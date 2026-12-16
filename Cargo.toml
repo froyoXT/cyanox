@@ -1,0 +1,29 @@
+[package]
+name = "cyanox"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+description = "Native Git graph client, written in Rust and GPUI."
+license = "MIT"
+publish = false
+
+[lib]
+name = "cyanox"
+path = "src/lib.rs"
+
+[dependencies]
+# Latest stable libgit2 binding. 0.22 is still a release candidate.
+git2 = "0.21.0"
+thiserror = "2.0.21"
+# Latest GPUI release (2026-12-09). This is the GPU UI; do not replace it.
+gpui = "0.3.0"
+gpui_platform = "0.3.0"
+crossbeam-channel = "0.5.17"
+# 2.0 is still beta.
+ropey = "1.6.1"
+similar = "3.3.0"
+syntect = "5.3.0"
+
+[[bin]]
+name = "cyanox"
+path = "src/main.rs"
